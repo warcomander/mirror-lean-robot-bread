@@ -314,6 +314,13 @@ def flour_air():
         circle(cx, cy, r, FLOUR)
 
 
+def tremble():
+    # small trembling arcs by the straining arms: the tray is HEAVY
+    for cx, cy in [(486, 560), (742, 586)]:
+        arc(cx, cy, 34, 34, math.radians(120), math.radians(210), 7, INK)
+        arc(cx, cy, 50, 50, math.radians(128), math.radians(202), 6, INK)
+
+
 def render():
     background()
     flour_floor()
@@ -321,6 +328,7 @@ def render():
     tray()
     loaf()
     flour_air()
+    tremble()
 
 
 def downsample():
